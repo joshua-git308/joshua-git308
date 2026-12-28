@@ -1,16 +1,24 @@
-## Hi there 👋
+# Abraham Joshua Ayomide
 
-<!--
-**joshua-git308/joshua-git308** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer and student at the Federal University of Technology
+Akure. I build web interfaces that are clear, fast and comfortable to
+use on any screen.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Frontend Development
+
+HTML, CSS, JavaScript and React. I focus on responsive layouts,
+reusable components, accessible forms and simple navigation.
+
+In **[project name]**, I built [main features] using [tools]. It helps
+[who] to [do what]. [Live demo] · [Source code]
+
+## Tools and Workflow
+
+Git and GitHub for version control, and VS Code for development.
+I write README files so others can understand and run my projects.
+
+## Currently Learning
+
+Full-stack development, with a focus on building REST APIs with Node.js, Express and MongoDB.
