@@ -22,3 +22,6 @@ I write README files so others can understand and run my projects.
 ## Currently Learning
 
 Full-stack development, with a focus on building REST APIs with Node.js, Express and MongoDB.
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/abraham-joshua-3748693a7) · [X](https://x.com/Joshua_10x) · [Email](mailto:Abraham.greatboy@gmail.com)
